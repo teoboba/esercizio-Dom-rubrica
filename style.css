@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(114, 125, 137);
+    color: black;
+}
+
+.btn-custom{
+    padding: 20px 40px;
+    color: black;
+    background-color: transparent;
+    border: 2px solid rgb(255, 215, 0);
+    display: block;
+    margin: 0px auto;
+}
+
+p{
+    margin: 0;
+    padding: 0;
+}
+
+.card-custom{
+    height: 50px;
+    border: 03px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
